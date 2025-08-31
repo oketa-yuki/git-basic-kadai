@@ -1,0 +1,15 @@
+PS C:\Users\okech\OneDrive\ドキュメント\git_challenge> git init
+Initialized empty Git repository in C:/Users/okech/OneDrive/ドキュメント/git_challenge/.git/
+PS C:\Users\okech\OneDrive\ドキュメント\git_challenge> git add hello_world.txt
+PS C:\Users\okech\OneDrive\ドキュメント\git_challenge> git commit -m 最初のｺﾐｯﾄ                      
+[main (root-commit) 1994b2d] 最初のｺﾐｯﾄ
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+PS C:\Users\okech\OneDrive\ドキュメント\git_challenge> git add hello_world.txt
+PS C:\Users\okech\OneDrive\ドキュメント\git_challenge>  git commit -m ２回目のｺﾐｯﾄ
+[main 8d33338] ２回目のｺﾐｯﾄ
+ 1 file changed, 1 insertion(+)
+PS C:\Users\okech\OneDrive\ドキュメント\git_challenge> git log --oneline
+8d33338 (HEAD -> main) ２回目のｺﾐｯﾄ
+1994b2d 最初のｺﾐｯﾄ
+PS C:\Users\okech\OneDrive\ドキュメント\git_challenge> 
